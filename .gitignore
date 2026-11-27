@@ -1,0 +1,24 @@
+models/
+data/
+.hf_cache/
+third_party/
+results/**/*.jsonl
+*.gguf
+.venv*/
+__pycache__/
+*.py[cod]
+*.log
+/results/logs/
+/results/*_smoke.txt
+/results/chartqa/smoke-*
+/results/chartqa/*.mem.txt
+/analysis/attribution_sample.csv
+/docs/remote-gpu-server-*.md
+/env.md
+/PLAN.md
+/Qwen3.5 多模态小模型：蒸馏 → 量化 → 端侧部署（图表 文档理解）.md
+/.agents/
+/.codex/
+/.aws/
+device_set/
+/ckpt/
